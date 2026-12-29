@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Støtte Café | Toledo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;1,400;1,600&family=Epilogue:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--noite:#26302c;--musgo:#3a4a43;--creme:#f4ede2;--rosa:#d9b3a4;--cafe:#6b4a35;--ink:#1f2623}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font:400 17px/1.55 Epilogue,sans-serif;background:var(--creme);color:var(--ink);padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:Spectral,serif;font-weight:600;line-height:1.05}
+.w{padding:0 22px;max-width:1100px;margin:0 auto}
+section{padding:72px 0}
+.rot{font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--cafe);margin-bottom:14px}
+.esc .rot{color:var(--rosa)}
+.esc{background:var(--noite);color:var(--creme)}
+.btn{display:inline-block;padding:15px 26px;background:var(--rosa);color:var(--noite);font-weight:700;text-decoration:none;border-radius:4px}
+.btn.o{background:none;border:1.5px solid currentColor;color:inherit}
+/* topo */
+.topo{padding:0;background:var(--noite);color:var(--creme)}
+.topo .foto{aspect-ratio:4/5;overflow:hidden}
+.topo .foto img{width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.topo .tx{padding:36px 22px 56px}
+.topo h1{font-size:clamp(46px,13vw,92px);margin-bottom:18px}
+.topo h1 em{color:var(--rosa);font-weight:400}
+.topo p{max-width:30em;margin-bottom:26px;color:#e4dccd}
+.topo .bt{display:flex;gap:12px;flex-wrap:wrap}
+.nota{background:var(--rosa);color:var(--noite);padding:26px 0}
+.nota .w{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.nota b{font:600 54px/1 Spectral,serif}
+.nota span{font-size:15px}
+/* vitrine */
+.vit h2{font-size:clamp(34px,9vw,60px);margin-bottom:34px;max-width:12em}
+.card{margin-bottom:46px;min-width:0}
+.card .pic{aspect-ratio:4/5;overflow:hidden;background:#ddd}
+.card .pic img{width:100%;height:100%;object-fit:cover}
+.card h3{font-size:30px;margin:16px 0 6px}
+.card p{color:#4b524e;margin-bottom:12px}
+.card a{font-weight:700;color:var(--cafe);text-decoration:none;border-bottom:2px solid var(--rosa)}
+.frase{text-align:center}
+.frase p{font:italic 400 clamp(28px,7.4vw,52px)/1.2 Spectral,serif;max-width:16em;margin:0 auto}
+.oc{display:grid;gap:22px;margin-top:34px}
+.oc div{border-top:1px solid #26302c55;padding-top:16px}
+.oc h3{font-size:28px;margin-bottom:6px}
+.oc p{color:#4b524e}
+.band{aspect-ratio:3/2;overflow:hidden;margin-top:44px}
+.band img{width:100%;height:100%;object-fit:cover;object-position:50% 70%}
+.gal h2{font-size:clamp(34px,9vw,56px);margin-bottom:28px}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.g .pic{overflow:hidden;aspect-ratio:1}
+.g .pic img{width:100%;height:100%;object-fit:cover}
+.g .l{grid-column:1/-1;aspect-ratio:3/2}
+.dep h2{font-size:clamp(34px,9vw,56px);margin-bottom:28px}
+blockquote{border-left:3px solid var(--rosa);padding:4px 0 4px 18px;margin-bottom:28px;font:italic 400 22px/1.4 Spectral,serif;white-space:pre-line}
+blockquote cite{display:block;font:500 13px Epilogue,sans-serif;font-style:normal;letter-spacing:.06em;margin-top:10px;color:var(--cafe)}
+.ped h2,.duv h2,.loja h2{font-size:clamp(34px,9vw,56px);margin-bottom:24px}
+form{display:grid;gap:14px;max-width:560px}
+fieldset{border:1.5px solid var(--cafe);padding:18px;display:grid;gap:10px;border-radius:4px}
+legend{font:600 22px Spectral,serif;padding:0 8px}
+form label{display:block;padding:12px 14px;border:1px solid #c9bda9;border-radius:4px;background:#fffaf1}
+form label:has(input[type=checkbox]:checked){background:var(--noite);color:var(--creme);border-color:var(--noite)}
+form label:has(:focus-visible){outline:3px solid var(--rosa)}
+form input[type=text]{width:100%;padding:13px;border:1px solid #c9bda9;border-radius:4px;font:inherit;background:#fffaf1;color:var(--ink)}
+[data-msg]{background:#fffaf1;border-left:3px solid var(--rosa);padding:12px 14px;font-size:15px}
+form .btn{text-align:center;background:var(--noite);color:var(--creme)}
+details{border-bottom:1px solid #c9bda9;padding:18px 0}
+summary{font:600 22px Spectral,serif;cursor:pointer}
+details p{margin-top:10px;color:#4b524e}
+.loja .pic{aspect-ratio:4/3;overflow:hidden;margin-bottom:26px}
+.loja .pic img{width:100%;height:100%;object-fit:cover}
+.hor{list-style:none;padding:0;margin:18px 0 26px}
+.hor li{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px solid #ffffff33}
+footer{padding:30px 22px 110px;background:#1b221f;color:#a9a597;font-size:14px;text-align:center}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:9;transform:translateY(170%);transition:transform .3s;text-align:center;box-shadow:0 8px 24px #0005}
+.fixo.v{transform:none}
+@media(min-width:800px){
+ .topo{display:grid;grid-template-columns:1fr 1fr;min-height:100vh;align-items:stretch}
+ .topo .foto{aspect-ratio:auto;order:2;height:100%}.topo .tx{align-self:center;padding:60px}
+ .vit .gr{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+ .oc{grid-template-columns:repeat(3,1fr)}
+ .fixo{display:none}
+}
+</style></head><body>
+<header class="topo">
+ <div class="foto"><img data-abre="0" src="img/f3.jpg" alt="Croissant de presunto e queijo e um café com leite" width="900" height="1200"></div>
+ <div class="tx">
+  <p class="rot" data-abre="1" style="color:var(--rosa)">Cafeteria em Toledo</p>
+  <h1 data-abre="2">Støtte <em>Café</em></h1>
+  <p data-abre="3">Croissant, torta, cappuccino e milk shake. Passe para o café da manhã de sexta e sábado ou para a pausa da tarde.</p>
+  <div class="bt" data-cta-topo data-abre="4"><a class="btn" data-btn href="#pedido">Montar meu pedido</a><a class="btn o" data-btn href="https://wa.me/5545998574492" target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+ </div>
+</header>
+<div class="nota"><div class="w"><b>5,0</b><span>de nota no Google, com 36 avaliações de quem já passou por aqui.</span></div></div>
+
+<section class="vit"><div class="w">
+ <p class="rot">O que sai da cozinha</p>
+ <h2>Cinco motivos para sentar um pouco</h2>
+ <div class="gr">
+ <article class="card" data-entra="sobe"><div class="pic"><img src="img/f1.jpg" style="object-position:30% 50%" alt="Torta com café expresso" loading="lazy"></div><h3>Torta</h3><p>Para a pausa da tarde, junto de um expresso.</p><a href="https://wa.me/5545998574492?text=Oi%2C%20St%C3%B8tte!%20Quero%20saber%20da%20torta%20de%20hoje." target="_blank" rel="noopener">Perguntar da torta</a></article>
+ <article class="card"><div class="pic"><img src="img/f3.jpg" style="object-position:50% 70%" alt="Croissant de presunto e queijo" loading="lazy"></div><h3>Croissant de presunto e queijo</h3><p>Para o café da manhã de sexta e sábado.</p><a href="https://wa.me/5545998574492?text=Oi%2C%20St%C3%B8tte!%20Quero%20o%20croissant%20de%20presunto%20e%20queijo." target="_blank" rel="noopener">Pedir o croissant</a></article>
+ <article class="card"><div class="pic"><img src="img/f2.jpg" style="object-position:60% 55%" alt="Caneca de café com espuma" loading="lazy"></div><h3>Café na caneca</h3><p>Para começar o dia ou recomeçar depois do almoço. Quem foi recomenda o cappuccino.</p><a href="https://wa.me/5545998574492?text=Oi%2C%20St%C3%B8tte!%20Quero%20um%20caf%C3%A9." target="_blank" rel="noopener">Pedir um café</a></article>
+ <article class="card"><div class="pic"><img src="img/f5.jpg" style="object-position:50% 55%" alt="Milk shake com calda de chocolate" loading="lazy"></div><h3>Milk shake</h3><p>Gelado, cremoso e com calda escorrendo. Para dividir ou não.</p><a href="https://wa.me/5545998574492?text=Oi%2C%20St%C3%B8tte!%20Quero%20um%20milk%20shake." target="_blank" rel="noopener">Pedir o milk shake</a></article>
+ <article class="card"><div class="pic"><img src="img/f4.jpg" style="object-position:50% 45%" alt="Copo gelado com morangos" loading="lazy"></div><h3>Copo gelado de morangos</h3><p>Para os dias quentes de Toledo.</p><a href="https://wa.me/5545998574492?text=Oi%2C%20St%C3%B8tte!%20Quero%20o%20copo%20gelado%20de%20morangos." target="_blank" rel="noopener">Pedir o copo gelado</a></article>
+ </div>
+</div></section>
+
+<section class="esc frase"><div class="w"><p data-palavras>Um lugar para voltar todo dia, para conversar sem pressa ou abrir o notebook com um bom café do lado.</p></div></section>
+
+<section class="oc-s"><div class="w">
+ <p class="rot">Quando passar por aqui</p>
+ <h2 style="font-size:clamp(34px,9vw,56px)">Do café da manhã à pausa da tarde</h2>
+ <div class="oc">
+  <div><h3>Sexta e sábado de manhã</h3><p>Das 8h às 11h, croissant e café para começar o fim de semana.</p></div>
+  <div><h3>Tarde, de segunda a sábado</h3><p>Das 14h às 19h, uma torta, um café e a conversa em dia.</p></div>
+  <div><h3>Dia de trabalho fora do escritório</h3><p>Quem foi conta que dá para trabalhar com calma e bom Wi-Fi.</p></div>
+ </div>
+ <div class="band"><img src="img/f1b.jpg" alt="Torta e café na mesa" loading="lazy"></div>
+</div></section>
+
+<section class="esc gal"><div class="w">
+ <p class="rot">Da mesa de vocês</p>
+ <h2>Mais um pouco do que sai por aqui</h2>
+ <div class="g">
+  <div class="pic l"><img src="img/f3b.jpg" alt="Croissant recheado com queijo derretido" loading="lazy"></div>
+  <div class="pic"><img src="img/f2.jpg" style="object-position:70% 70%" alt="Caneca de café" loading="lazy"></div>
+  <div class="pic"><img src="img/f5.jpg" style="object-position:50% 80%" alt="Milk shake" loading="lazy"></div>
+  <div class="pic"><img src="img/f1b.jpg" style="object-position:70% 50%" alt="Torta de perto" loading="lazy"></div>
+  <div class="pic"><img src="img/f4.jpg" style="object-position:50% 30%" alt="Morangos no copo" loading="lazy"></div>
+ </div>
+</div></section>
+
+<section class="dep"><div class="w">
+ <p class="rot">Quem deu 5 estrelas</p>
+ <h2>O que dizem no Google</h2>
+ <blockquote>Lugar MARAVILHOSO, tenho vontade de ir todos os dias. Comida e cafés são maravilhosos e o atendimento é ótimo.<cite>Vanessa D. no Google</cite></blockquote>
+ <blockquote>Tudo o que comi lá é um absurdo de bom!🤩
+Difícil escolher só um, então, meus preferidos são: tostado Ham and cheese e Milk shake de café😍😍😍<cite>Keiry B. no Google</cite></blockquote>
+ <blockquote>Ambiente acolhedor, tudo uma delícia, virou meu lugar favorito, sempre que posso vou<cite>Debora S. no Google</cite></blockquote>
+</div></section>
+
+<section class="ped" id="pedido" style="background:#ebe0cf"><div class="w">
+ <p class="rot">Monte o pedido</p>
+ <h2>O que vai hoje?</h2>
+ <form data-pedido="5545998574492" data-oi="Oi, Støtte! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+  <fieldset><legend>Escolha o que quiser</legend>
+   <label><input type="checkbox" value="uma torta" checked> Torta</label>
+   <label><input type="checkbox" value="um croissant de presunto e queijo"> Croissant de presunto e queijo</label>
+   <label><input type="checkbox" value="um café"> Café</label>
+   <label><input type="checkbox" value="um milk shake"> Milk shake</label>
+   <label><input type="checkbox" value="um copo gelado de morangos"> Copo gelado de morangos</label>
+  </fieldset>
+  <label for="det" style="border:0;background:none;padding:0">Algum detalhe? (opcional)</label>
+  <input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+  <p data-msg aria-live="polite">Oi, Støtte! Vim pelo site e quero fazer um pedido.</p>
+  <a class="btn" data-btn data-envia href="https://wa.me/5545998574492" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+ </form>
+</div></section>
+
+<section class="duv"><div class="w">
+ <p class="rot">Dúvidas</p><h2>Antes de vir</h2>
+ <details><summary>Como faço meu pedido?</summary><p>Monte acima e envie no WhatsApp. A mensagem já vai pronta.</p></details>
+ <details><summary>Quanto custa?</summary><p>Pergunte no WhatsApp, a equipe passa os valores do dia.</p></details>
+ <details><summary>Que horas abre?</summary><p>De segunda a quinta, das 14h às 19h. Sexta e sábado, das 8h às 11h e das 14h às 19h. Domingo fechado.</p></details>
+ <details><summary>Onde fica?</summary><p>Av. Mal. Castelo Branco, 1460, Novo Sarandi, Toledo, PR.</p></details>
+ <details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+</div></section>
+
+<section class="esc loja"><div class="w">
+ <p class="rot">Como chegar</p><h2>Novo Sarandi, Toledo</h2>
+ <div class="pic" data-entra="foto"><div class="pic"><img src="img/f0.jpg" alt="Entrada da Støtte Café" loading="lazy"></div></div>
+ <p>Av. Mal. Castelo Branco, 1460, Novo Sarandi, Toledo, PR, 85927-000</p>
+ <ul class="hor"><li><span>Segunda a quinta</span><span>14h às 19h</span></li><li><span>Sexta e sábado</span><span>8h às 11h e 14h às 19h</span></li><li><span>Domingo</span><span>Fechado</span></li></ul>
+ <a class="btn" data-btn href="https://wa.me/5545998574492" target="_blank" rel="noopener">Falar no WhatsApp</a>
+</div></section>
+<footer>Støtte Café · Toledo, PR</footer>
+<a class="btn fixo" data-btn href="https://wa.me/5545998574492" target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>(function(){var f=document.querySelector('.fixo');function s(){f.classList.toggle('v',scrollY>700)}addEventListener('scroll',s,{passive:true});s()})()</script>
+<script src="kit.js" defer></script>
+</body></html>
